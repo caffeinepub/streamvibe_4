@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* StreamVibe Dark Theme — always dark */
+    --background: 0.12 0.012 243;
+    --foreground: 0.97 0.005 243;
+    --card: 0.17 0.014 243;
+    --card-foreground: 0.97 0.005 243;
+    --popover: 0.19 0.016 243;
+    --popover-foreground: 0.97 0.005 243;
+    --primary: 0.78 0.15 75;
+    --primary-foreground: 0.12 0.012 243;
+    --secondary: 0.21 0.018 243;
+    --secondary-foreground: 0.97 0.005 243;
+    --muted: 0.21 0.018 243;
+    --muted-foreground: 0.72 0.02 243;
+    --accent: 0.78 0.15 75;
+    --accent-foreground: 0.12 0.012 243;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.97 0.005 243;
+    --border: 0.27 0.02 243;
+    --input: 0.21 0.018 243;
+    --ring: 0.78 0.15 75;
+    --chart-1: 0.78 0.15 75;
+    --chart-2: 0.6 0.118 184;
+    --chart-3: 0.5 0.12 280;
+    --chart-4: 0.828 0.189 84;
+    --chart-5: 0.65 0.18 30;
+    --sidebar: 0.155 0.014 243;
+    --sidebar-foreground: 0.97 0.005 243;
+    --sidebar-primary: 0.78 0.15 75;
+    --sidebar-primary-foreground: 0.12 0.012 243;
+    --sidebar-accent: 0.21 0.018 243;
+    --sidebar-accent-foreground: 0.97 0.005 243;
+    --sidebar-border: 0.27 0.02 243;
+    --sidebar-ring: 0.78 0.15 75;
+
+    /* Custom tokens */
+    --gold: 0.78 0.15 75;
+    --gold-glow: oklch(0.78 0.15 75 / 0.3);
+    --surface-1: 0.12 0.012 243;
+    --surface-2: 0.17 0.014 243;
+    --surface-3: 0.21 0.018 243;
+    --text-primary: 0.97 0.005 243;
+    --text-secondary: 0.72 0.02 243;
+    --chip-active-bg: 0.94 0.008 243;
+    --chip-active-fg: 0.12 0.012 243;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: oklch(var(--surface-1));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--gold));
+  }
+}
+
+@layer utilities {
+  .gold-glow {
+    box-shadow: 0 0 0 2px var(--gold-glow), 0 0 20px var(--gold-glow);
+  }
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .bg-gold {
+    background-color: oklch(var(--gold));
+  }
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+  .gradient-logo {
+    background: linear-gradient(90deg, oklch(0.78 0.18 55), oklch(0.65 0.2 280));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
